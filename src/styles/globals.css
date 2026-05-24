@@ -1,0 +1,21 @@
+@keyframes slideIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes glow{0%{box-shadow:0 0 0 0 rgba(102,126,234,0.4)}100%{box-shadow:0 0 0 20px rgba(102,126,234,0)}}
+
+:root{
+  --bg:linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --panel:#ffffff;
+  --primary:#667eea;
+  --primary-dark:#764ba2;
+  --muted:#7b8093;
+  --accent:#ff6b6b;
+}
+
+*{
+  box-sizing:border-box;
+  font-family:Inter, system-ui, Arial, sans-serif;
+}
+
+body,html,#root{
+  height:100%;
+  margin:0;
+}
